@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Input/output data — mai pubblicare file reali
+*.xlsx
+*.xls
+*.csv
+input/
+logs/
+
+# Editor
+.idea/
+.vscode/
+
+# OS
+.DS_Store
